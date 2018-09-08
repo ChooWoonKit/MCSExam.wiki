@@ -1,1 +1,1 @@
-Welcome to the MCSExam wiki!
+Welcome to the MCSExam Wiki!
